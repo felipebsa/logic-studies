@@ -1,36 +1,54 @@
-# HackerRank Studies
+# Logic Studies
 
-My daily practice of programming logic and Python, to keep my fundamentals sharp.
+[Versão em português](README.pt-BR.md)
 
-All challenges, code comments and notes in this repository are in English, so I also practice technical English while I study.
+My practice of programming logic and algorithms in Python.
+
+All challenges, code comments and notes in this repository are in English, so I also practice technical English while I study. Portuguese versions of the guides are available.
+
+## Goals
+
+1. Prepare for OBI 2027, Level 2, Programming track, in Python.
+2. Prepare for technical interviews on logic and algorithms in Python.
+3. Keep HackerRank as complementary practice.
+
+AI and applied back-end studies live in the `ai-study` and `web-business-study` repositories.
+
+## Organization
+
+| Folder | Content |
+|--------|---------|
+| [roadmap/](roadmap/ROADMAP.en.md) | Study stages with checklists and criteria |
+| [cheatsheet/](cheatsheet/python-syntax.en.md) | Python syntax in my own words |
+| [relearn/](relearn/README.md) | Old exercises to solve again from scratch |
+| [hackerrank/](hackerrank/) | HackerRank solutions: Python, Problem Solving, SQL |
+| [obi/](obi/README.md) | OBI tasks by year |
+| [interviews/](interviews/) | One folder per algorithm pattern |
+| [notes/](notes/) | Learnings and [error log](notes/errors-log.md) |
+| [templates/](templates/solution_header.md) | Header for new solutions |
+
+## How to start
+
+1. Read the [roadmap](roadmap/ROADMAP.en.md) and find the current stage.
+2. In the first week, follow [relearn](relearn/README.md) and fill in the [cheatsheet](cheatsheet/python-syntax.en.md).
+3. Start each new solution with the [header template](templates/solution_header.md).
+4. Run a solution with `python path/to/main.py` and type the input.
+5. Write each mistake in the [error log](notes/errors-log.md).
 
 ## Progress
 
-| Track           | Solved | Level |
-|-----------------|--------|-------|
-| Python          | 9      | Easy  |
-| Problem Solving | 0      | Easy  |
-| SQL             | 0      | Basic |
+Counted from the files in the repository on 2026-12-12.
 
-## Structure
-
-- `python/`: exercises from the Python track
-- `problem_solving/`: algorithm and logic challenges
-- `sql/`: queries and database practice
-- `notes/`: things I learned and mistakes I made
-
-Each challenge has its own folder with a `main.py` inside, for example `python/introduction/loops/main.py`.
-
-## File header
-
-Each solution starts with a short comment:
-
-```python
-# Challenge: If-Else
-# Link: https://www.hackerrank.com/challenges/py-if-else
-# Difficulty: Easy
-# Note: where I got stuck and how I solved it (optional)
-```
+| Track | Solved | Detail |
+|-------|--------|--------|
+| HackerRank Python | 9 | 8 Easy, 1 Medium |
+| HackerRank Problem Solving | 0 | |
+| HackerRank SQL | 0 | |
+| Relearn | 0 of 9 | |
+| OBI 2024 | 0 of 17 | |
+| OBI 2025 | 0 of 13 | |
+| OBI 2026 | 0 of 13 | |
+| Interview patterns | 0 | 11 folders, no solutions yet |
 
 ## About me
 
