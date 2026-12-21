@@ -37,6 +37,8 @@ Pronto quando: em 10 problemas seguidos, anotei a complexidade esperada a partir
 
 ## Etapa 3: Padrões
 
+Pegue os problemas das etapas 3 a 5 no NeetCode 150.
+
 - [ ] Hash map e contagem
 - [ ] Two pointers
 - [ ] Sliding window
@@ -46,15 +48,17 @@ Pronto quando: em 10 problemas seguidos, anotei a complexidade esperada a partir
 - [ ] Busca binária
 - [ ] Simulação
 - [ ] Recursão
+- [ ] Lista ligada
 
 Pronto quando: cada padrão tem pelo menos 3 problemas resolvidos e, em um problema novo, consigo nomear o padrão e justificar.
 
-## Etapa 4: Grafos e árvores
+## Etapa 4: Grafos, árvores e heaps
 
 - [ ] BFS
 - [ ] DFS
 - [ ] Grade como grafo
 - [ ] Travessias em árvore
+- [ ] Heap e fila de prioridade
 - [ ] Dijkstra, depois dos itens acima
 
 Pronto quando: consigo escrever BFS e DFS de memória e resolvi pelo menos 3 problemas de cada item.
@@ -68,23 +72,11 @@ Pronto quando: consigo escrever BFS e DFS de memória e resolvi pelo menos 3 pro
 
 Pronto quando: para cada item consigo descrever o estado, a transição e o caso base antes de programar, e resolvi pelo menos 3 problemas.
 
-## Etapa 6: SQL para entrevista
+## Etapa 6
 
-Roda em paralelo com as etapas 3 a 5, e começa depois que a etapa 3 estiver firme.
+AI engineering eu estudo no repositório `ai-study`.
 
-- [ ] Joins
-- [ ] Group by
-- [ ] Window functions
-- [ ] Índices
-- [ ] SQL injection e queries parametrizadas
-
-Pronto quando: escrevo cada tipo de consulta sem consultar, e sei explicar quando um índice ajuda e como uma query parametrizada impede injection.
-
-## Etapa 7
-
-AI engineer vive no repositório `ai-study`.
-
-## Etapa 8: só OBI, depois da Fase 1
+## Etapa 7: só OBI, depois da Fase 1
 
 - [ ] Heap avançado
 - [ ] DP com máscara de bits

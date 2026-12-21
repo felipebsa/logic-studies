@@ -21,34 +21,33 @@ Os estudos de IA e back-end aplicado ficam nos repositórios `ai-study` e `web-b
 | [roadmap/](roadmap/ROADMAP.pt-BR.md) | Etapas de estudo com checklists e critérios |
 | [cheatsheet/](cheatsheet/python-syntax.pt-BR.md) | Sintaxe de Python com minhas palavras |
 | [relearn/](relearn/README.pt-BR.md) | Exercícios antigos para refazer do zero |
-| [hackerrank/](hackerrank/) | Soluções do HackerRank: Python, Problem Solving, SQL |
+| [hackerrank/](hackerrank/) | Soluções do HackerRank: Python e Problem Solving |
 | [obi/](obi/README.pt-BR.md) | Tarefas da OBI por ano |
-| [interviews/](interviews/) | Uma pasta por padrão de algoritmo |
+| [interviews/](interviews/README.pt-BR.md) | Soluções do NeetCode 150, uma pasta por padrão de algoritmo |
 | [notes/](notes/) | Aprendizados e [log de erros](notes/errors-log.md) |
-| [templates/](templates/solution_header.md) | Cabeçalho para novas soluções |
+| [templates/](templates/) | [Cabeçalho de solução](templates/solution_header.md) e [modelo para LeetCode](templates/leetcode_solution.md) |
 
 ## Como começar
 
 1. Leia o [roadmap](roadmap/ROADMAP.pt-BR.md) e veja a etapa atual.
 2. Na primeira semana, siga o [relearn](relearn/README.pt-BR.md) e preencha a [cheatsheet](cheatsheet/python-syntax.pt-BR.md).
-3. Comece cada solução nova com o [modelo de cabeçalho](templates/solution_header.md).
-4. Rode uma solução com `python caminho/para/main.py` e digite a entrada.
+3. Comece cada solução nova com o [modelo de cabeçalho](templates/solution_header.md). Para LeetCode, use o [modelo para LeetCode](templates/leetcode_solution.md) e leia o [guia de entrevistas](interviews/README.pt-BR.md).
+4. Rode uma solução com `python caminho/para/main.py` e digite a entrada. Soluções do LeetCode não leem entrada, então teste com asserts dentro de `if __name__ == "__main__"`.
 5. Anote cada erro no [log de erros](notes/errors-log.md).
 
 ## Progresso
 
-Contado a partir dos arquivos do repositório em 12/12/2026.
+Contado a partir dos arquivos do repositório em 21/12/2026.
 
 | Trilha | Resolvidos | Detalhe |
 |--------|------------|---------|
 | HackerRank Python | 9 | 8 Easy, 1 Medium |
 | HackerRank Problem Solving | 0 | |
-| HackerRank SQL | 0 | |
 | Relearn | 0 de 9 | |
 | OBI 2024 | 0 de 17 | |
 | OBI 2025 | 0 de 13 | |
 | OBI 2026 | 0 de 13 | |
-| Padrões de entrevista | 0 | 11 pastas, ainda sem soluções |
+| Padrões de entrevista | 0 | 15 pastas, ainda sem soluções |
 
 ## Sobre mim
 

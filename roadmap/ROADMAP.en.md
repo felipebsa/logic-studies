@@ -37,6 +37,8 @@ Done when: for 10 problems in a row, I wrote down the expected complexity from t
 
 ## Stage 3: Patterns
 
+Take the problems for stages 3 to 5 from NeetCode 150.
+
 - [ ] Hash map and counting
 - [ ] Two pointers
 - [ ] Sliding window
@@ -46,15 +48,17 @@ Done when: for 10 problems in a row, I wrote down the expected complexity from t
 - [ ] Binary search
 - [ ] Simulation
 - [ ] Recursion
+- [ ] Linked list
 
 Done when: each pattern has at least 3 problems solved, and in a new problem I can name the pattern and justify it.
 
-## Stage 4: Graphs and trees
+## Stage 4: Graphs, trees and heaps
 
 - [ ] BFS
 - [ ] DFS
 - [ ] Grid as a graph
 - [ ] Tree traversals
+- [ ] Heap and priority queue
 - [ ] Dijkstra, after the items above
 
 Done when: I can write BFS and DFS from memory and have solved at least 3 problems with each item.
@@ -68,23 +72,11 @@ Done when: I can write BFS and DFS from memory and have solved at least 3 proble
 
 Done when: for each item I can describe the state, the transition and the base case before coding, and have solved at least 3 problems.
 
-## Stage 6: SQL for interviews
+## Stage 6
 
-Runs in parallel with stages 3 to 5, and starts after stage 3 is solid.
+AI engineering is studied in the `ai-study` repository.
 
-- [ ] Joins
-- [ ] Group by
-- [ ] Window functions
-- [ ] Indexes
-- [ ] SQL injection and parameterized queries
-
-Done when: I can write each kind of query without looking it up, and explain when an index helps and how a parameterized query prevents injection.
-
-## Stage 7
-
-AI engineering lives in the `ai-study` repository.
-
-## Stage 8: OBI only, after Phase 1
+## Stage 7: OBI only, after Phase 1
 
 - [ ] Advanced heap
 - [ ] Bitmask DP
