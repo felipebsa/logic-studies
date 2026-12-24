@@ -1,6 +1,6 @@
 # Roadmap
 
-[Versão em português](ROADMAP.pt-BR.md)
+[Português](ROADMAP.pt-BR.md)
 
 A stage is done when its "Done when" criterion is met, not only when the boxes are checked.
 

@@ -1,6 +1,6 @@
 # Grafos e árvores
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

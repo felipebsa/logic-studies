@@ -1,6 +1,6 @@
 # Programação dinâmica
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

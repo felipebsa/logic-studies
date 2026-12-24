@@ -1,6 +1,6 @@
 # OBI
 
-[English version](README.md)
+[English](README.md)
 
 Tarefas da Olimpíada Brasileira de Informática (OBI), modalidade Programação, Nível 2.
 

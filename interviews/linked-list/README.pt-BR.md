@@ -1,6 +1,6 @@
 # Lista ligada
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

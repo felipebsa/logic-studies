@@ -1,6 +1,6 @@
 # Busca binária
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

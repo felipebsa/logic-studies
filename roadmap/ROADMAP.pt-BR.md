@@ -1,6 +1,6 @@
 # Roadmap
 
-[English version](ROADMAP.en.md)
+[English](ROADMAP.en.md)
 
 Uma etapa está pronta quando o critério "Pronto quando" é cumprido, não só quando as caixas estão marcadas.
 

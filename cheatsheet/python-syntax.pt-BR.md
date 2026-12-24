@@ -1,6 +1,6 @@
 # Cheatsheet de sintaxe Python
 
-[English version](python-syntax.en.md)
+[English](python-syntax.en.md)
 
 ## Leitura de entrada
 

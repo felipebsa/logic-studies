@@ -1,6 +1,6 @@
 # Ordenação e guloso
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

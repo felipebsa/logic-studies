@@ -1,6 +1,6 @@
 # Heap and priority queue
 
-[Versão em português](README.pt-BR.md)
+[Português](README.pt-BR.md)
 
 ## Goal
 

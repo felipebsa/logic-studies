@@ -1,6 +1,6 @@
 # Python syntax cheatsheet
 
-[Versão em português](python-syntax.pt-BR.md)
+[Português](python-syntax.pt-BR.md)
 
 ## Reading input
 

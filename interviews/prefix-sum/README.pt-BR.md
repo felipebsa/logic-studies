@@ -1,6 +1,6 @@
 # Soma de prefixo
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

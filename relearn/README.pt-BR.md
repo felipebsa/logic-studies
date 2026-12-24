@@ -1,6 +1,6 @@
 # Relearn
 
-[English version](README.md)
+[English](README.md)
 
 Exercício de reativação: refazer do zero os problemas que eu já tinha resolvido.
 

@@ -1,6 +1,6 @@
 # Hash map e contagem
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

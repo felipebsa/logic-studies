@@ -1,6 +1,6 @@
 # Logic Studies
 
-[Versão em português](README.pt-BR.md)
+[Português](README.pt-BR.md)
 
 My practice of programming logic and algorithms in Python.
 

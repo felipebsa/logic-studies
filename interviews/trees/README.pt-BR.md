@@ -1,6 +1,6 @@
 # Árvores
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

@@ -1,6 +1,6 @@
 # NeetCode 150
 
-[Versão em português](README.pt-BR.md)
+[Português](README.pt-BR.md)
 
 Solve Easy problems first, then Medium. Leave Hard for later.
 

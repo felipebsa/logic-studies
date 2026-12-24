@@ -1,6 +1,6 @@
 # OBI
 
-[Versão em português](README.pt-BR.md)
+[Português](README.pt-BR.md)
 
 Tasks from the Brazilian Informatics Olympiad (OBI), Programming track, Level 2.
 

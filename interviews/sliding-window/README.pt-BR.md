@@ -1,6 +1,6 @@
 # Sliding window
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

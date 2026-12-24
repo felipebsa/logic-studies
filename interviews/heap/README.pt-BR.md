@@ -1,6 +1,6 @@
 # Heap e fila de prioridade
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

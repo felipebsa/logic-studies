@@ -1,6 +1,6 @@
 # Pilha e fila
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

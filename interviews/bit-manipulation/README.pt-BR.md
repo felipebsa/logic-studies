@@ -1,6 +1,6 @@
 # Manipulação de bits
 
-[English version](README.md)
+[English](README.md)
 
 ## Objetivo
 

@@ -1,6 +1,6 @@
 # Relearn
 
-[Versão em português](README.pt-BR.md)
+[Português](README.pt-BR.md)
 
 Reactivation exercise: solve again, from scratch, the problems I had already solved.
 
